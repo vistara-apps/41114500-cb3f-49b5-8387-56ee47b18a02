@@ -10,8 +10,8 @@
     "iconUrl": "https://wellnessbase.xyz/icon.png",
     "splashImageUrl": "https://wellnessbase.xyz/splash.png",
     "splashBackgroundColor": "#0a1929",
-    "homeUrl": "https://wellnessbase.xyz",
-    "webhookUrl": "https://api.wellnessbase.xyz/farcaster-webhook",
+    "homeUrl": "https://app-47b18a02-xf56.vercel.app",
+    "webhookUrl": "https://app-47b18a02-xf56.vercel.app/api/webhook",
     "subtitle": "Personalized wellness, powered by AI",
     "description": "Achieve sustainable health goals with AI-driven plans, community support, and onchain achievements on Base.",
     "screenshotUrls": [
@@ -20,7 +20,14 @@
       "https://wellnessbase.xyz/screenshot3.png"
     ],
     "primaryCategory": "health",
-    "tags": ["wellness", "health", "ai", "fitness", "nutrition", "base"],
+    "tags": [
+      "wellness",
+      "health",
+      "ai",
+      "fitness",
+      "nutrition",
+      "base"
+    ],
     "heroImageUrl": "https://wellnessbase.xyz/hero.png",
     "tagline": "Transform your wellness journey with AI",
     "ogTitle": "WellnessBase - AI-Powered Wellness on Base",
